@@ -1,0 +1,6 @@
+{
+  "name": "Grimório VTT",
+  "description": "Virtual Tabletop (VTT) completo para RPG de Mesa com mapas interativos, grade quadrada/hexagonal, tokens, fichas completas, rolagem de dados e campanhas em JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
